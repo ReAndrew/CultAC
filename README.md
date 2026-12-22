@@ -1,4 +1,4 @@
-# CultAC
+# CultAC - Better Webhook
 
 CultAC is an open source Minecraft anticheat designed to support the latest versions of Minecraft.
 
